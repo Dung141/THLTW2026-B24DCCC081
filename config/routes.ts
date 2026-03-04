@@ -42,6 +42,12 @@
 		icon: 'OrderedListOutlined',
 		component: './TodoList',
 	},
+	{
+		path: '/th01',
+		name: 'TH01',
+		icon: 'FunctionOutlined',
+		component: './TH01',
+	},
 
 	// DANH MUC HE THONG
 	// {
