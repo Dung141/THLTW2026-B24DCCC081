@@ -43,6 +43,58 @@
 		component: './TodoList',
 	},
 
+
+	// TH02 exercises
+	{
+		path: '/th02',
+		name: 'TH02',
+		routes: [
+			{
+				path: '/th02/bai1',
+				component: './TH02/Bai1',
+			},
+				{
+					path: '/th02/bai2',
+					name: 'Bai2',
+					routes: [
+						{
+							path: '/th02/bai2/khoi',
+							component: './TH02/Bai2/Khoi',
+						},
+						{
+							path: '/th02/bai2/mon',
+							component: './TH02/Bai2/Monhoc',
+						},
+						{
+							path: '/th02/bai2/cauhoi',
+							component: './TH02/Bai2/Cauhoi',
+						},
+						{
+							path: '/th02/bai2/dethi',
+							component: './TH02/Bai2/Dethi',
+						},
+						{
+							path: '/th02/bai2',
+							exact: true,
+							component: './TH02/Bai2',
+						},
+					],
+				},
+			{
+				path: '/th02',
+				redirect: '/th02/bai1',
+			},
+		],
+	},
+
+	// TH03 exercises
+	{
+		path: '/th03',
+		name: 'TH03',
+		component: './TH03',
+		icon: 'CalendarOutlined',
+	},
+
 	// DANH MUC HE THONG
 	// {
 	// 	name: 'DanhMuc',
@@ -59,28 +111,29 @@
 
 	{
 		path: '/notification',
+		layout: false,
+		hideInMenu: true,
 		routes: [
 			{
-				path: './subscribe',
+				path: '/notification/subscribe',
 				exact: true,
 				component: './ThongBao/Subscribe',
 			},
 			{
-				path: './check',
+				path: '/notification/check',
 				exact: true,
 				component: './ThongBao/Check',
 			},
 			{
-				path: './',
+				path: '/notification',
 				exact: true,
 				component: './ThongBao/NotifOneSignal',
 			},
 		],
-		layout: false,
-		hideInMenu: true,
 	},
 	{
 		path: '/',
+		redirect: '/dashboard',
 	},
 	{
 		path: '/403',
