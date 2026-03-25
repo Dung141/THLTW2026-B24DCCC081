@@ -95,6 +95,14 @@
 		icon: 'CalendarOutlined',
 	},
 
+	// TH04 exercises
+	{
+		path: '/th04',
+		name: 'TH04',
+		component: './TH04',
+		icon: 'FileTextOutlined',
+	},
+
 	// DANH MUC HE THONG
 	// {
 	// 	name: 'DanhMuc',
