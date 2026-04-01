@@ -102,7 +102,13 @@
 		component: './TH04',
 		icon: 'FileTextOutlined',
 	},
-
+	// TH05 exercises
+	{
+		path: '/th05',
+		name: 'TH05',
+		component: './TH05',
+		icon: 'AppstoreOutlined',
+	},
 	// DANH MUC HE THONG
 	// {
 	// 	name: 'DanhMuc',
