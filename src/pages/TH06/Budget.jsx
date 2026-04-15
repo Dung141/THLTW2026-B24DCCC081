@@ -1,5 +1,5 @@
 import { Alert, Card, Col, Row, Statistic } from "antd";
-import { Pie } from "@ant-design/charts";
+// import { Pie } from "@ant-design/charts";
 
 export default function Budget({ itinerary = [], budgetLimit = 1000 }) {
   const totals = itinerary.reduce(
@@ -23,26 +23,26 @@ export default function Budget({ itinerary = [], budgetLimit = 1000 }) {
     { type: "Lưu trú", value: totals.hotel },
   ].filter((item) => item.value > 0);
 
-  const config = {
-    appendPadding: 10,
-    data: pieData,
-    angleField: "value",
-    colorField: "type",
-    radius: 0.8,
-    label: {
-      type: "spider",
-      labelHeight: 30,
-      content: "{name}: {value}",
-    },
-    interactions: [{ type: "element-active" }],
-    statistic: {
-      title: false,
-      content: {
-        style: { fontSize: "16px" },
-        formatter: () => `Tổng ${total}k`,
-      },
-    },
-  };
+// const config = {
+  //   appendPadding: 10,
+  //   data: pieData,
+  //   angleField: "value",
+  //   colorField: "type",
+  //   radius: 0.8,
+  //   label: {
+  //     type: "spider",
+  //     labelHeight: 30,
+  //     content: "{name}: {value}",
+  //   },
+  //   interactions: [{ type: "element-active" }],
+  //   statistic: {
+  //     title: false,
+  //     content: {
+  //       style: { fontSize: "16px" },
+  //       formatter: () => `Tổng ${total}k`,
+  //     },
+  //   },
+  // };
 
   return (
     <div>
@@ -85,7 +85,29 @@ export default function Budget({ itinerary = [], budgetLimit = 1000 }) {
             </Col>
           </Row>
           <div style={{ marginTop: 24, minHeight: 380 }}>
-            <Pie {...config} />
+            <div style={{ textAlign: "center", padding: "20px" }}>
+              <h3>Phân bổ chi phí</h3>
+              <div style={{ display: "flex", justifyContent: "space-around", flexWrap: "wrap" }}>
+                {pieData.map((item, index) => (
+                  <div key={index} style={{ margin: "10px", textAlign: "center" }}>
+                    <div style={{
+                      width: "100px",
+                      height: "100px",
+                      borderRadius: "50%",
+                      backgroundColor: ["#1890ff", "#52c41a", "#faad14"][index % 3],
+                      display: "flex",
+                      alignItems: "center",
+                      justifyContent: "center",
+                      color: "white",
+                      fontWeight: "bold"
+                    }}>
+                      {item.value}k
+                    </div>
+                    <div style={{ marginTop: "8px" }}>{item.type}</div>
+                  </div>
+                ))}
+              </div>
+            </div>
           </div>
         </>
       )}

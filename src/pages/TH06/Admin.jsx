@@ -154,7 +154,7 @@ export default function Admin({ destinations = [], setDestinations = () => {} })
   ];
 
   return (
-    <div className="th06-admin">
+    <div>
       <h2>Trang quản trị</h2>
       <Button type="primary" icon={<PlusOutlined />} onClick={() => openModal()}>
         Thêm điểm đến
