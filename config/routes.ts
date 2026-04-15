@@ -109,6 +109,12 @@
 		component: './TH05',
 		icon: 'AppstoreOutlined',
 	},
+	{
+		path: '/th06',
+		name: 'TH06',
+		component: './TH06',
+		icon: 'AppstoreOutlined',
+	},
 	// DANH MUC HE THONG
 	// {
 	// 	name: 'DanhMuc',
@@ -145,6 +151,15 @@
 			},
 		],
 	},
+	// KTGK exercises
+	{
+		path: '/ktgk',
+		name: 'KTGK',
+		exact: true,
+		component: './KTGK/index',
+		icon: 'ShoppingCartOutlined',
+	},
+
 	{
 		path: '/',
 		redirect: '/dashboard',
