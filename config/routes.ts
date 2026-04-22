@@ -115,6 +115,13 @@
 		component: './TH06',
 		icon: 'AppstoreOutlined',
 	},
+	// TH07 exercises
+	{
+		path: '/th07',
+		name: 'TH07',
+		component: './TH07',
+		icon: 'AppstoreOutlined',
+	},
 	// DANH MUC HE THONG
 	// {
 	// 	name: 'DanhMuc',
@@ -178,3 +185,4 @@
 		component: './exception/404',
 	},
 ];
+
