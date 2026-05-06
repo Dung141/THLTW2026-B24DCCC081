@@ -21,10 +21,8 @@ export default function ManageTag() {
   const handleOk = () => {
     form.validateFields().then((values) => {
       if (editingTag) {
-        // Edit existing tag
         setTags(tags.map(t => t === editingTag ? values.name : t));
       } else {
-        // Add new tag
         setTags([...tags, values.name]);
       }
       setIsModalVisible(false);

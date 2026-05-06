@@ -26,10 +26,8 @@ export default function ManagePost() {
   const handleOk = () => {
     form.validateFields().then((values) => {
       if (editingPost) {
-        // Edit existing post
         setPosts(posts.map(p => p.id === editingPost.id ? { ...p, ...values } : p));
       } else {
-        // Add new post
         const newPost = {
           ...values,
           id: Date.now(),

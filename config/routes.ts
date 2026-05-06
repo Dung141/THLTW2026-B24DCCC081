@@ -122,6 +122,18 @@
 		component: './TH07',
 		icon: 'AppstoreOutlined',
 	},
+	{
+		path: '/th08',
+		name: 'TH08',
+		component: './TH08',
+		icon: 'HeartOutlined',
+	},
+	{
+		path: '/th09',
+		name: 'TH09',
+		component: './TH09',
+		icon: 'ProfileOutlined',
+	},
 	// DANH MUC HE THONG
 	// {
 	// 	name: 'DanhMuc',

@@ -108,11 +108,9 @@ app.listen(3000, () => {
 
 \`\`\`javascript
 app.get('/api/users', (req, res) => {
-  // Get all users
 });
 
 app.post('/api/users', (req, res) => {
-  // Create new user
 });
 \`\`\`
 

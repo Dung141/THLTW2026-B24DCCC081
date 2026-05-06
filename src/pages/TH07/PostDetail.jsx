@@ -8,11 +8,9 @@ export default function PostDetail({ post, onBack }) {
 
   useEffect(() => {
     if (post) {
-      // Tự động tăng view count
       const updatedPost = { ...post, views: post.views + 1 };
       setCurrentPost(updatedPost);
       
-      // Cập nhật trong localStorage để duy trì view count
       const storedPosts = JSON.parse(localStorage.getItem('posts') || '[]');
       const postIndex = storedPosts.findIndex(p => p.id === post.id);
       if (postIndex !== -1) {
@@ -26,7 +24,6 @@ export default function PostDetail({ post, onBack }) {
     return <div style={{ padding: 20 }}>Không tìm thấy bài viết</div>;
   }
 
-  // Tìm bài viết liên quan (cùng thẻ, trừ bài đang xem)
   const relatedPosts = posts
     .filter(p => 
       p.id !== currentPost.id && 

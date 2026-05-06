@@ -9,7 +9,6 @@ export default function Home({ onPostClick }) {
   const [selectedTag, setSelectedTag] = useState("");
   const [page, setPage] = useState(1);
 
-  // Debounce search input
   const debouncedSetSearch = useMemo(
     () => debounce((value) => {
       setDebouncedSearch(value);
